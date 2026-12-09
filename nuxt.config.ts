@@ -45,6 +45,14 @@ export default defineNuxtConfig({
     '/api/**': {
       cors: process.env.NUXT_API_CORS === 'true',
     },
+    // The dashboard shell is rendered by the Worker, so set its security headers here.
+    '/dashboard/**': {
+      headers: {
+        'X-Frame-Options': 'DENY',
+        'X-Content-Type-Options': 'nosniff',
+        'Referrer-Policy': 'no-referrer',
+      },
+    },
     '/sphere.bin': {
       headers: { 'Cache-Control': 'public, max-age=2592000, immutable' },
     },

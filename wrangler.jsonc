@@ -12,6 +12,9 @@
     "nodejs_compat"
   ],
   "keep_vars": true,
+  // Per-version preview URLs stay reachable forever and keep serving old code
+  // against the production KV namespace, so turn them off.
+  "preview_urls": false,
   "upload_source_maps": true,
   "observability": {
     "logs": {
