@@ -1,0 +1,5 @@
+# Applied by Cloudflare static assets to the dashboard pages.
+/dashboard/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
